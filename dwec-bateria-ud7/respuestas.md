@@ -4,8 +4,12 @@ Cuando tengas el comprobador en verde, contesta aquí sin mirar los apuntes (2�
 Es lo que te preguntarán en la defensa de la práctica.
 
 1. ¿Por qué en JSX se escribe `className` y no `class`? ¿Qué hace React con `{"<b>hola</b>"}` y por qué es bueno?
+
 Porque asi funciona su filosofía, y sobre lo de las etiquetas en texto, simplemente las escapa y por eso es bueno, porque asi por ahí no pueden meter codigo malicioso en la pagina.
+
 2. En `TarjetaLibro`, ¿por qué usas `<Autor … />` en vez de copiar su `<p>`? ¿Qué ganas si mañana cambia el formato del autor?
+
+Es como que Autor es una funcion HTML que tu le pasas dos parametros y te lo coloca en un formato ya elegido, si cambia el formato, simplemente con recolocar las variables ya estaría, y cambiaria sin tocar varios p el formato del autor
 
 3. ¿Qué es `children`? Pon un ejemplo de un componente de la batería que no sabe qué lleva dentro.
 
