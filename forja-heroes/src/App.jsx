@@ -10,3 +10,12 @@ export default function App() {
     </main>
   );
 }
+export function TarjetaHeroe({ heroe }) {
+  return (
+    <article className="tarjeta">
+      <h3>{heroe.nombre}</h3>
+      <p>Clase: {heroe.clase}</p>
+      <p>Nivel: {heroe.nivel}</p>
+    </article>
+  )
+}
